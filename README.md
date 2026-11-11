@@ -1,2 +1,19 @@
 # very-simple-apk-policy
-中文：给极简离线apk用的通用隐私政策页（后面内容都是用vivo翻译机翻的）；English: General privacy policy page for the minimalist offline APK.；日本語:極簡離線apk用の通用プライバシーポリシーページ；한국어：미니멀 오프라인 APK용 범용 개인정보처리방침 페이지；Español:Página de política de privacidad universal para la APK minimalista sin conexión；Français:Page de politique de confidentialité universelle pour l’APK hors ligne minimaliste
+
+给极简离线 APK 用的通用隐私政策页。
+
+## 核心原则
+- **完全离线**：本应用不联网，不收集、不上传任何用户数据。
+- **无追踪**：不含第三方统计、广告 SDK 或用户行为分析。
+
+## 语言说明 / Language
+- 中文为基准版本。
+- English: General privacy policy page for minimalist offline APK (no data collected).
+
+## 关于作者
+- B站：[@湖上的莲蓬](https://space.bilibili.com/73184937)
+- 聚合主页：https://lit.link/bilihushangdelianpeng
+- 反馈：请优先使用 GitHub Issues（建议项目专用邮箱，勿留 QQ 邮箱明文）
+
+## 开源与版权
+- 元素数据综合公开资料整理，项目以 Apache-2.0 开源。
